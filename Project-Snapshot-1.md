@@ -1,4 +1,4 @@
-# Project Snapshot 1
+
 <br>
 
 ## Completed Activities
