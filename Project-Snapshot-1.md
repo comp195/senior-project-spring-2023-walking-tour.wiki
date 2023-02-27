@@ -46,5 +46,10 @@ We did not have weekly standup meeting for the week of 20th -24th. We are to car
 
 
 ![Phases](https://user-images.githubusercontent.com/72991637/221446907-c5a30d6a-2d37-4f49-b6d2-ce2767797f14.png)
+![TaRhonda Code 2](https://user-images.githubusercontent.com/72991637/221452085-3e45917a-fcb8-4de5-80aa-2fb7820cdd95.png)
+
+![TaRhonda Code](https://user-images.githubusercontent.com/72991637/221452091-317efa93-d0a5-4586-b3ee-b2d0ba25e818.png)
+
+
 
 ----
