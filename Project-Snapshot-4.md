@@ -25,5 +25,8 @@
 </ul>
 </p>
 
+## Senior Project Poster discussion
+We created the poster on the information we have by far. The poster can be updated when we have more progress on the project by next week.
+
 ## Weekly Standup Meeting
 On the 12th of April, we were able to showcase the demo of our project and receive feedback from the professor. 
