@@ -13,6 +13,7 @@ The following is a procedure to test if the code works. This will be done by ins
 </ul>
 
 ## Testing for Trip Mode
+![image](https://user-images.githubusercontent.com/61854184/236605996-536a8a46-ef3e-4315-803c-e63afbc30740.png)
 The following is a procedure to test if the code works. This will be done by installing the Android app on the phone. Then, the user will carry out the procedure below while walking with their phone.
 <ul>
 <li><b>True</b>  Upon clicking the Directing Mode, does the map will bring you to the activity where it will show locate button to pinpoint the user's location</li>
