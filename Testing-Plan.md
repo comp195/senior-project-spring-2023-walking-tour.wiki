@@ -1,5 +1,9 @@
 ## Testing for Directing Mode
 The following is a procedure to test if the code works. This will be done by installing the Android app on the phone. Then, the user will carry out the procedure below while walking with their phone.
+<br>
+![image](https://user-images.githubusercontent.com/72991637/236605912-e34334e8-8af2-48b4-b587-ee01bff6ca32.png)
+
+<br>
 <ul>
 <li><b>True</b>  Upon clicking the Directing Mode, does the map will bring you to the activity where it will show locate button to pinpoint the user's location</li>
 <li><b>True</b> The Map will show two markers: the user's location and destination marker</li>
