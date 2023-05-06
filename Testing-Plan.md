@@ -14,6 +14,7 @@ The following is a procedure to test if the code works. This will be done by ins
 <li><b>True</b>  Upon clicking the Directing Mode, does the map will bring you to the activity where it will show locate button to pinpoint the user's location</li>
 <li><b>True</b> The program will load the buildings that match the selected building type by the user. </li>
 <li><b>True</b> The program will create a polyline that goes through every selected building with the shortest path. </li>
+<li><b>True</b> The program will update the user's location and the icon that represents the user while the user is moving. </li>
 <li><b>True</b> The program will broadcast the voice recording of the building the user is approaching (if there is one). </li>
 <li><b>True</b> The program will remove the marker on the map if the related building is visited. </li>
 </ul>
